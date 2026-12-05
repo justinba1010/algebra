@@ -1,4 +1,4 @@
-= Chapter 1 — Algebra
+= Chapter 2 — Operations
 
 == Operations
 
@@ -182,6 +182,6 @@ $A = {a, b}$.
 Let the alphabet $A$ be any set. Then the set of all sequences of $A* = {a_1 a_2...a_n | a in A}$ can be denoted as $A*$. Then we can define the operation concatenation $a * b = a_1 a_2 a_3 ... a_n b_1 b_2 b_3 ... b_n$.
 
   + Let $A = {0,1}$, then let $a = 0000$ and $b = 1111$. Then $a * b != b * a$, as $00001111 != 11110000$. So this is not commutative.
-  + Trivially it's commutative because
+  + Trivially it's associative because
     $(a * b) * c = a * (b * c)$ as $(a_1...a_n b_1...b_n)*c = a_1...a_n b_1...b_n c_1 ... c_n = a * (b_1...b_n c_1...c_n) $
-  + The identity element is the empty sequence. 
+  + The identity element is the empty sequence.
