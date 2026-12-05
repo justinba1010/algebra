@@ -47,13 +47,13 @@
   + $x * e = x; x * e = x + e + 1 = x; e = -1$, the identity is -1.
   + $x * x'=e; x * x' = x + x' + 1 = -1; x' = -2 - x$, the inverse is $-2 - x$.
 
-+ *Example.* $x * y = x + 2y + 4$
++ $x * y = x + 2y + 4$
   + $x * y = x + 2y + 4; y * x = y + 2x + 4$. Thus this is not commutative.
   + $x * (y * z) = x * (y + 2z + 4) = x + 2y + 4z + 12; (x * y) * z = (x + 2y + 4) + 2z + 4$. Thus this is not associative.
   + $x * e = x; x + 2e + 4 = x; 2e = -4; e = -2$. $e = -2$.
   + $x * x' = e; x + 2x' + 4 = -2; 2x' = -x - 6$. $x' = - (x+6)/2$.
 
-+ *Example.* $x * y = |x + y|$
++ $x * y = |x + y|$
   + $x * y = |x + y|; y * x = |y + x|$. As long as addition over the set is commutative.
   + $x * (y * z) = |x + |y + z||; (x * y) * z = ||x + y| + z|$. This is associative on $RR_(>=0)$, as addition is associative in $RR_(>=0)$ and in $RR_(>=0)$ $|a| = a$. However in $RR$, this is not true, e.g. $(x,y,z) = (5, -5, 0)$. $||5 + (-5)| + 0| = 0$, but $|5 + |-5 + 0|| = 10$.
   + $x * e = x; |x + e| = x$. There are no answers if $x < 0$.
