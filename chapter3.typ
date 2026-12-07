@@ -1,7 +1,8 @@
 #import "@preview/cetz:0.5.2"
 #import "@preview/cetz-venn:0.2.0"
 
-= Chapter 3 - Groups
+#import "template.typ": exercises
+#show: exercises.with(chapter: 3, title: "Groups")
 
 A group has 3 properties. It holds that it the operation $<G, *>$:
   + $*$ is associative

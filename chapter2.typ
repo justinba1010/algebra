@@ -1,4 +1,5 @@
-= Chapter 2 — Operations
+#import "template.typ": exercises
+#show: exercises.with(chapter: 2, title: "Operations")
 
 == Operations
 
