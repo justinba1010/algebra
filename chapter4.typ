@@ -58,3 +58,7 @@ The book says to use the example of the set of matrices.
 
 + If $a b = e$, then $a b b^(-1) = b^(-1)$, then $a^(-1) a b^(-1) b = a^(-1) b^(-1)$, $e = a^(-1) b^(-1)$. We know from theorem 2, that $a = b^(-1)$ and $b = a^(-1)$. Then $e = b a$.
 + If $a b c = e$, then $c = b^(-1) a^(-1)$, $b = a^(-1) c^(-1)$, $a = c^(-1) b^(-1)$. $c a b = b^(-1) a^(-1) a b = e$ and $b c a = a^(-1) c^(-1) c a = e$.
++ A generalization of the above is that any composition that equals the identity, implies every permutation for that to be true? $x_1 x_2 x_3 ... x_n = e => forall k in {1...n} x_k...x_n x_1...x_(k-1) = e$. However $a c b$ is not guaranteed to be $e$.
+
+  *Proof*: Let $x_1 x_2 ... x_n = e$, then $a = x_1...x_k$ and $b = x_(k+1)...x_n$, then $b a = x_(k+1)...x_n x_1 ... x_k$.
++ If $x a y = a^(-1); a y = x^(-1) a^(-1); a = x^(-1) a^(-1) y^(-1)$, then $a^(-1) = y a x$. Then $x a y = y a x = a^(-1)$.
