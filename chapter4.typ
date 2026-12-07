@@ -60,5 +60,60 @@ The book says to use the example of the set of matrices.
 + If $a b c = e$, then $c = b^(-1) a^(-1)$, $b = a^(-1) c^(-1)$, $a = c^(-1) b^(-1)$. $c a b = b^(-1) a^(-1) a b = e$ and $b c a = a^(-1) c^(-1) c a = e$.
 + A generalization of the above is that any composition that equals the identity, implies every permutation for that to be true? $x_1 x_2 x_3 ... x_n = e => forall k in {1...n} x_k...x_n x_1...x_(k-1) = e$. However $a c b$ is not guaranteed to be $e$.
 
-  *Proof*: Let $x_1 x_2 ... x_n = e$, then $a = x_1...x_k$ and $b = x_(k+1)...x_n$, then $b a = x_(k+1)...x_n x_1 ... x_k$.
+  *Theorem 4* If $x_1 x_2 ... x_n = e$, then $forall k in {1...n} x_k...x_n x_1...x_(k-1) = e$.
+
+  *Proof*: Let $x_1 x_2 ... x_n = e$, then $a = x_1...x_k$ and $b = x_(k+1)...x_n$, then $b a = x_(k+1)...x_n x_1 ... x_k$. By theorem 2, $b a = e$ and $x_(k+1)...x_n x_1 ... x_k = e$.
+
 + If $x a y = a^(-1); a y = x^(-1) a^(-1); a = x^(-1) a^(-1) y^(-1)$, then $a^(-1) = y a x$. Then $x a y = y a x = a^(-1)$.
+
++ Let a, b, c be equal to its own inverse. If $a b = c$.
+  + $a b = c; a b c = c c; b c = a c c; b c = a$
+  + $b c = a; b c c = a c; b = a c$.
+
++ If $a b c = (a b c)^(-1)$ then $a b c c^(-1) b^(-1) a^(-1) = e$.
+  + We have $a b c (a b c)^(-1) = e$, by substitution we get $a b c a b c = e$ which means we can rewrite by the theorem proven above as $b c a b c a = e$ and  $c a b c a b = e$. Thus $a b c = (a b c)^(-1)$, $b c a = (b c a)^(-1)$, $c a b = (c a b)^(-1)$.
++ If $a = a^(-1)$, and $b = b^(-1)$. We want $(a b) (b a) = e$.
+  + $e = e; a a^(-1) b b^(-1) = e; a a b b = e; a b (b a) = e$. Thus $b a = (a b)^(-1)$.
++ Prove $a = a^(-1)$ iff $a^2 = e$.
+  + Assume $a = a^(-1)$, then $e = e; a a^(-1) = e; a a = e; a^2 = e$.
+  + Assume $a^2 = e$, then $a a = e; a a a^(-1) = a^(-1); a = a^(-1)$.
++ Let $c = c^(-1)$, then $a b = c <=> a b c = e$.
+  + $a b = c; a b c = c c; a b c = c c^(-1); a b c = e$.
+  + $a b c = e; a b c c = c; a b c c^(-1) = c; a b = c$.
+
+= Counting Elements and Their Inverses
+
+Let $G$ be a finite group, and let $S$ be the set of all the elements of $G$ that are not equal to their own inverse.
+
+In parts 4,5,6 let $G$ be a finite abelian group, say $G = {e, a_1, a_2, ..., a_n}$.
+
+$S = {x in G : x != x^(-1)}$
+
++ In any finite group $G$, the number of elements not equal to their own inverse is an even number. \
+  *Proof*: For every $x in S$, we know $(x^(-1))^(-1)=x$, which means $x^(-1) in S$. So $|S| = 2n$.
++ The number of elements of G equal to it's own inverse is odd or even, depending on whether the elements in G is odd or even. \
+  *Proof*: We can partition $G$ in $S$, $S'$ and ${e}$, where $S' = {x}$. We know the cardinality of $|S| = 2n$ from the previous proof. And we know $|{e}| = 1$, and $|G| = |S| + |S'| + |{e}| = 2n + x + 1$. Which tells us that if $|G| = 2n + 1$, then $|S'| = 2k$, and if $|G| = 2n$, then $|S'| = 2k + 1$.
++ If the order of $G$ is even, then by the previous proof, we know that $|S'|$ is odd, thus there exists at least 1 element where $x != e$ and $x = x^(-1)$.
++ Prove $(a_1 a_2 ... a_n)^2 = e$.\
+  *Proof*: Let $k$ divide the group where $a_(i < k) in S'$ and $a_(i >= k) in S$.\
+  $(a_1a_2...a_n)^2 = (a_1...a_n)(a_1...a_n)$ by commutative property \
+  $(a_1 a_1 a_2 a_2 ... a_k a_k ... a_n a_n)$ by the definition $a in S'$, we know $a_i a_i = e$ for $i <k$. \
+  $a_k a_k ... a_n a_n$ by the disjoint set property, we know there is a pairing for each of these \
+  $(a_k ... a_n)(a_k ... a_n)$, and that each can be reduced by each disjoint set as: \
+  $((a_k a_(k+1)) ... a_n)((a_k a_(k+1))... a_n)$, where $(a_k a_(k+1))$ form each pair \
+  $(e)(e)$ thus $(a_1 a_2...n)^2 = e$.
+
++ If there is no element $x != e$ such that $x = x^(-1)$ then $a_1 a_2 ... a_n = e$. \
+  *Proof*: Assume that $a_0 ...a_n != e$, then $a_1 ... a_n = a_k$ by closure. \
+  $a_0 ... a_n a_1 ... a_n = a_k a_1 ... a_n$ \
+  $(a_0 ... a_n)^2 = a_k a_k$\
+  $e = a_k a_k$, thus $a_k = a_k^(-1)$, a contradiction!
++ If there is exactly one element $x != e$ such that $x = x^(-1)$, then $a_1 a_2 ... a_n = x$. \
+  *Proof*: Let $S' = {a_1}$ and $S = {a_2,...,a_n}$. We know $S$ can be broken into disjoint pairs, that each cancel. Thus: \
+  $a_1(a_2 ... a_n) = a_1$.
+
+== Constructing Small Groups
+
+== Direct Products of Groups
+
+== Powers and Roots of Group Elements
