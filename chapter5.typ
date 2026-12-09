@@ -26,7 +26,7 @@ $H = {2^n : n in ZZ}$.
 )
 (Note that in this example the operation of $G$ and $H$ is multiplication. In the next problem, it is addition.)
 
-+ $G = chevron.l RR, + chevron.r$, $H = {log a : a in QQ, a > 0}$. \
++ $G = chevron.l RR, + chevron.r, $ $H = {log a : a in QQ, a > 0}$. \
   $log 1/5^10 < log 1/e^10 -> log 1/5^10 < -10$, $-10 < 0$    
 + $G = chevron.l RR, + chevron.r$, $H = {log n : n in ZZ, n > 0}$. \
   $log 2 in.not ZZ$
@@ -34,7 +34,10 @@ $H = {2^n : n in ZZ}$.
   HINT: Use the following formula from trigonometry:
   $ tan(x + y) = (tan x + tan y) / (1 - tan x tan y) $ \
   This is not closed. Let $x = y = pi/4$, then $1 = tan(pi/4)$. $x + y = pi/2$. $tan((pi/4) + tan(pi/4))/(1 - tan(pi/4)tan(pi/4)) = 2/0$.
-+ $G = chevron.l RR^*, dot chevron.r$, $H = {2^n 3^m : m, n in ZZ}$.
++ $G = chevron.l RR^*, dot chevron.r$, $H = {2^n 3^m : m, n in ZZ}$. \
+  If $2^n 3^m, 2^i 3^j$, then $2^n 3^m 2^i 3^j = 2^(n+i)3^(m+j)$. \
+  $ 2^n 3^m x^(-1) = 2^0 3^0 = 1 => x^(-1) = 2^(-n) 3^(-m) $
+  Thus $H$ is a subgroup of $G$.
 + $G = chevron.l RR times RR, + chevron.r$, $H = {(x, y) : y = 2x}$.
 + $G = chevron.l RR times RR, + chevron.r$, $H = {(x, y) : x^2 + y^2 > 0}$.
 + Let $C$ and $D$ be sets, with $C subset.eq D$. Prove that $P_C$ is a subgroup of $P_D$. (See Chapter 3, Exercise C.)
@@ -176,8 +179,6 @@ Cayley diagrams are a useful way of finding new groups.
 
 Write the table of the groups having the following Cayley diagrams: (REMARK: You may take any point to represent $e$, because there is perfect symmetry in a Cayley diagram. Choose $e$, then label the diagram and proceed.)
 
-#missing[the Cayley diagrams for these exercises]
-
 == Coding Theory: Generator Matrix and Parity-Check Matrix of a Code
 
 For the reader who does not know the subject, linear algebra will be developed in Chapter 28. However, some rudiments of vector and matrix multiplication will be needed in this exercise; they are given here:
@@ -190,15 +191,11 @@ When $bold(a) dot bold(b) = 0$, as in the last example, we say that $bold(a)$ an
 
 A _matrix_ is a rectangular array of numbers. An "$m$ by $n$ matrix" ($m times n$ matrix) has $m$ rows and $n$ columns. For example,
 
-#missing[the $3 times 4$ matrix $B$]
-
 is a $3 times 4$ matrix: It has three rows and four columns. Notice that each row of $B$ is a vector with four components, and each column of $B$ is a vector with three components.
 
 If $A$ is any $m times n$ matrix, let $bold(a)_1, bold(a)_2, ..., bold(a)_n$ be the columns of $A$. (Each column of $A$ is a vector with $m$ components.) If $bold(x)$ is any vector with $m$ components, $bold(x) A$ denotes the vector
 $ bold(x) A = (bold(x) dot bold(a)_1, bold(x) dot bold(a)_2, ..., bold(x) dot bold(a)_n) $
 That is, the components of $bold(x) A$ are obtained by dot multiplying $bold(x)$ by the successive columns of $A$. For example, if $B$ is the matrix of the previous paragraph and $bold(x) = (3, 1, -2)$, then the components of $bold(x) B$ are
-
-#missing[the computation of the components of $bold(x) B$]
 
 that is, $bold(x) B = (-7, 3, -15, 8)$.
 
